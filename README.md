@@ -26,7 +26,7 @@
 </table>
 
 <p align="center">
-  <img src="./assets/contribution-city.svg?v=13" width="100%" alt="Contribution city: a 3D skyline of my GitHub activity, every building is a day and taller buildings mean more contributions" />
+  <img src="./assets/contribution-city.svg" width="100%" alt="Contribution city: a 3D skyline of my GitHub activity, every building is a day and taller buildings mean more contributions" />
 </p>
 
 
@@ -43,11 +43,8 @@
 
 ## Top projects
 
-### [Virtual Farm 2.0](https://github.com/MugdhoAI/virtual-farm-2.0)
-An agricultural economics simulation project I founded, to help farmers compare crop decisions before committing real resources. I authored its product requirements document. Version 2.0, in development and not deployed, has a Flask API covering six Boro rice season decisions, seeded simulation logic, an early access signup endpoint backed by SQLite, and 81 pytest tests. Version 1.0 live prototype: [virtualfarm.netlify.app](https://virtualfarm.netlify.app).
-
 ### [SQLite in C](https://github.com/MugdhoAI/sqlite-c)
-A relational database engine built from scratch in C11, inspired by SQLite. Its own file format with 4096 byte pages, a B tree with leaf splits, a SQL parser, and an interactive shell for INSERT and SELECT. Automated tests, a 1,000 row insert benchmark, and CI with AddressSanitizer and UndefinedBehaviorSanitizer. Educational, and not compatible with SQLite database files.
+A relational database engine built from scratch in C11, inspired by SQLite. Its own file format with 4096 byte pages, a multi level B tree, a hand written SQL parser covering INSERT, SELECT, UPDATE, and DELETE, and transactions protected by a rollback journal. Measured capacity of 129,480 rows, benchmarked head to head against SQLite 3.45.1 with the comparison published in the repo, and released as v0.2.0. Automated tests and CI with AddressSanitizer and UndefinedBehaviorSanitizer. Educational, and not compatible with SQLite database files.
 
 ### [Search Engine](https://github.com/MugdhoAI/search-engine)
 A search engine built from scratch in Python. An inverted index answers AND, OR, and quoted phrase queries, ranked by TF-IDF with deterministic results. CLI and web app, JSON persistence, and CI across Python 3.11 to 3.13.
@@ -60,21 +57,19 @@ A FastAPI REST API for storing secrets, built to learn backend security properly
 
 ## Focus
 
-My long term goal is to build Virtual Farm into a real company and become an AI engineer. I value strong fundamentals, clear thinking, and technical depth, and the discipline to take a project from an idea to something people can actually use.
+I build reliable software and study computer science, working toward AI engineering. My ground is systems and databases in C, search and ranking algorithms, and Python backend engineering, and I learn in the open by contributing to real codebases.
 
 ## Open source
 
-**129+ pull requests merged and counting** across open source projects. I contribute by learning the surrounding implementation, solving concrete issues, adding tests, and responding to maintainer feedback. A few examples:
+**104 pull requests merged** across open source projects. I contribute by learning the surrounding implementation, solving concrete issues, adding tests, and responding to maintainer feedback. A few examples:
 
 | Contribution | What I worked on |
 | --- | --- |
-| [Future AGI #3923](https://github.com/future-agi/future-agi/pull/3923) · **merged** | Guarded the LLM completion paths in the evaluation engine against empty provider responses and added regression tests |
 | [Soup #1243](https://github.com/MakazhanAlpamys/Soup/pull/1243) · **merged** | Fixed Transformers 5 BatchEncoding handling in sequence distillation and added regression coverage |
 | [Soup #1053](https://github.com/MakazhanAlpamys/Soup/pull/1053) · **merged** | Fixed Rich markup handling for model names supplied by users and added regression coverage |
 | [Provena #182](https://github.com/rajfirke/provena/pull/182) · **merged** | Added regression coverage for CLI commands available at the top level exposed in help output |
 | [cubrid-mcp-server #1](https://github.com/MugdhoAI/cubrid-mcp-server/pull/1) · **merged** | Fixed SQL comment handling in audit categorization with regression coverage |
 | [pycubrid #378](https://github.com/cubrid-lab/pycubrid/pull/378) · **merged** | Added strict positive integer validation for Cursor.arraysize across sync and async cursors |
-| [Toolbelt #325](https://github.com/codercops/toolbelt/pull/325) · **merged** | Made the JWT encoder reject payloads that are not objects, completed in the CoderCops Open Source Program |
 
 <p align="center">
   <sub>The contribution city above is drawn from my real GitHub activity and refreshed daily by a generator I built: every building is a day, taller buildings mean more contributions, and quiet days stay parks.</sub>
