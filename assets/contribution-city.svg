@@ -353,6 +353,8 @@
 <g transform="translate(808.8 451.2)"><animateTransform attributeName="transform" type="scale" additive="sum" dur="2.80s" fill="freeze" values="0 0;0 0;1.18 1.18;1 1" keyTimes="0;0.6000;0.8679;1" keySplines="0.33 1.4 0.5 1"/><rect x="-1" y="-4" width="2" height="5" fill="#5b4632"/><circle cx="0" cy="-8.5" r="5" fill="#237c34"/><circle cx="-3.4" cy="-5.6" r="3.4" fill="#1d692c"/></g>
 <polygon points="861.0,439.0 884.0,450.5 861.0,462.0 838.0,450.5" fill="#092010"/>
 <g transform="translate(861.0 450.5)"><animateTransform attributeName="transform" type="scale" additive="sum" dur="2.80s" fill="freeze" values="1 0;1 0;1 1.03;1 1" keyTimes="0;0.6196;0.8875;1" keySplines="0.33 1.4 0.5 1"/><g transform="translate(-861.0 -450.5)"><g transform="translate(155.0 0) scale(0.82 1)"><polygon points="838.0,403.7 861.0,415.2 861.0,462.0 838.0,450.5" fill="#113b1f"/><polygon points="884.0,403.7 861.0,415.2 861.0,462.0 884.0,450.5" fill="#19542b"/><polygon points="861.0,392.2 884.0,403.7 861.0,415.2 838.0,403.7" fill="#278444"/></g></g></g>
+<polygon points="907.0,439.0 930.0,450.5 907.0,462.0 884.0,450.5" fill="#16351f"/>
+<g transform="translate(899.8 448.7)"><animateTransform attributeName="transform" type="scale" additive="sum" dur="2.80s" fill="freeze" values="0 0;0 0;1.15 1.15;1 1" keyTimes="0;0.6393;0.9071;1" keySplines="0.33 1.4 0.5 1"/><circle cx="0" cy="-2" r="3" fill="#1f4429"/></g>
 <polygon points="838.0,450.5 861.0,462.0 838.0,473.5 815.0,462.0" fill="#0e2f17"/>
 <g transform="translate(838.0 462.0)"><animateTransform attributeName="transform" type="scale" additive="sum" dur="2.80s" fill="freeze" values="1 0;1 0;1 1.03;1 1" keyTimes="0;0.6250;0.8929;1" keySplines="0.33 1.4 0.5 1"/><g transform="translate(-838.0 -462.0)"><g transform="translate(150.8 0) scale(0.82 1)"><polygon points="815.0,419.0 838.0,430.5 838.0,473.5 815.0,462.0" fill="#1a572a"/><polygon points="861.0,419.0 838.0,430.5 838.0,473.5 861.0,462.0" fill="#257c3c"/><polygon points="838.0,407.5 861.0,419.0 838.0,430.5 815.0,419.0" fill="#39c25e"/></g></g></g>
 <circle cx="48" cy="516" r="4" fill="#3572A5"/>
@@ -367,5 +369,5 @@
 <text x="440.79999999999995" y="520" font-size="12.5" fill="#9fb3a8">Jupyter Notebook 7%</text>
 <circle cx="599.5" cy="516" r="4" fill="#d8b93c"/>
 <text x="609.5" y="520" font-size="12.5" fill="#9fb3a8">JavaScript 6%</text>
-<text x="1156" y="520" font-size="11.5" fill="#5b7263" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Jun 28 to Dec 9, 2026 · refreshes daily</text>
+<text x="1156" y="520" font-size="11.5" fill="#5b7263" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Jun 28 to Dec 10, 2026 · refreshes daily</text>
 </svg>
