@@ -61,10 +61,13 @@ I build reliable software and study computer science, working toward AI engineer
 
 ## Open source
 
-**104 pull requests merged** across open source projects. I contribute by learning the surrounding implementation, solving concrete issues, adding tests, and responding to maintainer feedback. A few examples:
+**169 pull requests merged** in total, including merged work in external projects such as Future AGI, CloudBurst Intelligence, and CoderCops ogcops. In FastAPI Discussions, one of my answers was marked as the accepted answer, on cleaning up a temporary file after a FileResponse. I contribute by learning the surrounding implementation, solving concrete issues, adding tests, and responding to maintainer feedback. A few examples:
 
 | Contribution | What I worked on |
 | --- | --- |
+| [Future AGI #3923](https://github.com/future-agi/future-agi/pull/3923) · **merged** | Guarded the six sites the maintainer specified, with the evidence mapped site by site |
+| [CloudBurst #37](https://github.com/Nandaninaulaa/Cloudburst-intelligence-System/pull/37) · **merged** | Weather provider refactor work during Winter of Code Social |
+| [CoderCops ogcops #460](https://github.com/codercops/ogcops/pull/460) · **merged** | Use og:image:url when og:image has no content, with tests |
 | [Soup #1243](https://github.com/MakazhanAlpamys/Soup/pull/1243) · **merged** | Fixed Transformers 5 BatchEncoding handling in sequence distillation and added regression coverage |
 | [Soup #1053](https://github.com/MakazhanAlpamys/Soup/pull/1053) · **merged** | Fixed Rich markup handling for model names supplied by users and added regression coverage |
 | [Provena #182](https://github.com/rajfirke/provena/pull/182) · **merged** | Added regression coverage for CLI commands available at the top level exposed in help output |
