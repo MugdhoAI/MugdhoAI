@@ -61,18 +61,15 @@ I build reliable software and study computer science, working toward AI engineer
 
 ## Open source
 
-**169 pull requests merged** in total, including merged work in external projects such as Future AGI, CloudBurst Intelligence, and CoderCops ogcops. In FastAPI Discussions, one of my answers was marked as the accepted answer, on cleaning up a temporary file after a FileResponse. I contribute by learning the surrounding implementation, solving concrete issues, adding tests, and responding to maintainer feedback. A few examples:
+**169 pull requests merged** in total, **8 in external projects**, plus one accepted answer in [FastAPI Discussions](https://github.com/fastapi/fastapi/discussions/16889). I learn the surrounding implementation, solve concrete issues, add tests, and respond to maintainer feedback.
 
-| Contribution | What I worked on |
+| Contribution | Work |
 | --- | --- |
-| [Future AGI #3923](https://github.com/future-agi/future-agi/pull/3923) · **merged** | Guarded the six sites the maintainer specified, with the evidence mapped site by site |
-| [CloudBurst #37](https://github.com/Nandaninaulaa/Cloudburst-intelligence-System/pull/37) · **merged** | Weather provider refactor work during Winter of Code Social |
-| [CoderCops ogcops #460](https://github.com/codercops/ogcops/pull/460) · **merged** | Use og:image:url when og:image has no content, with tests |
-| [Soup #1243](https://github.com/MakazhanAlpamys/Soup/pull/1243) · **merged** | Fixed Transformers 5 BatchEncoding handling in sequence distillation and added regression coverage |
-| [Soup #1053](https://github.com/MakazhanAlpamys/Soup/pull/1053) · **merged** | Fixed Rich markup handling for model names supplied by users and added regression coverage |
-| [Provena #182](https://github.com/rajfirke/provena/pull/182) · **merged** | Added regression coverage for CLI commands available at the top level exposed in help output |
-| [cubrid-mcp-server #1](https://github.com/MugdhoAI/cubrid-mcp-server/pull/1) · **merged** | Fixed SQL comment handling in audit categorization with regression coverage |
-| [pycubrid #378](https://github.com/cubrid-lab/pycubrid/pull/378) · **merged** | Added strict positive integer validation for Cursor.arraysize across sync and async cursors |
+| [Future AGI #3923](https://github.com/future-agi/future-agi/pull/3923) | Guarded the six sites the maintainer specified, evidence mapped site by site |
+| [CoderCops ogcops #460](https://github.com/codercops/ogcops/pull/460) | og:image:url fallback when og:image has no content, with tests |
+| [CloudBurst #37](https://github.com/Nandaninaulaa/Cloudburst-intelligence-System/pull/37) | Core prediction and alert tests, Winter of Code Social |
+| [Soup #1243](https://github.com/MakazhanAlpamys/Soup/pull/1243) | Transformers 5 BatchEncoding fix with regression coverage |
+| [pycubrid #378](https://github.com/cubrid-lab/pycubrid/pull/378) | Strict positive integer validation for Cursor.arraysize, sync and async |
 
 <p align="center">
   <sub>The contribution city above is drawn from my real GitHub activity and refreshed daily by a generator I built: every building is a day, taller buildings mean more contributions, and quiet days stay parks.</sub>
