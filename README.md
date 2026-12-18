@@ -43,33 +43,34 @@
 
 ## Top projects
 
+### [Virtual Farm 2.0](https://github.com/MugdhoAI/virtual-farm-2.0)
+An agricultural decision support project for exploring connected farm choices: land, seed, fertilizer, labor, irrigation, and whether to sell or store a harvest. Flask backend, browser frontend, validated simulation inputs, and automated tests. The rebuild is in active development. Missing model data is reported, never replaced with invented figures. Version 1 is live at [virtualfarm.netlify.app](https://virtualfarm.netlify.app).
+
 ### [SQLite in C](https://github.com/MugdhoAI/sqlite-c)
 A relational database engine built from scratch in C11, inspired by SQLite. Its own file format with 4096 byte pages, a multi level B tree, a hand written SQL parser covering INSERT, SELECT, UPDATE, and DELETE, and transactions protected by a rollback journal. Measured capacity of 129,480 rows, benchmarked head to head against SQLite 3.45.1 with the comparison published in the repo, and released as v0.2.0. Automated tests and CI with AddressSanitizer and UndefinedBehaviorSanitizer. Educational, and not compatible with SQLite database files.
+
+### [ImportGuard](https://github.com/MugdhoAI/ImportGuard)
+A review-first CSV mapping and validation workspace. Import a CSV, map its columns to a target schema, validate every row against deterministic rules, and export clean data, with human approval before anything is final. Built on a FastAPI backend, entered in the Meta Global AI Developer Hackathon, and released as v1.0.0.
 
 ### [Search Engine](https://github.com/MugdhoAI/search-engine)
 A search engine built from scratch in Python. An inverted index answers AND, OR, and quoted phrase queries, ranked by TF-IDF with deterministic results. CLI and web app, JSON persistence, and CI across Python 3.11 to 3.13.
 
-### [ImportGuard](https://github.com/MugdhoAI/ImportGuard)
-A review-first CSV mapping and validation workspace, shipped and live. Import a CSV, map its columns to a target schema, validate every row against deterministic rules, and export clean data, with human approval before anything is final. Built on a FastAPI backend, entered in the Meta Global AI Developer Hackathon, and released as v1.0.0. Live demo: [importguard.onrender.com](https://importguard.onrender.com).
-
-### [Vault API](https://github.com/MugdhoAI/vault-api)
-A FastAPI REST API for storing secrets, built to learn backend security properly. Argon2 password hashing, Fernet encryption at rest, JWT access tokens, and secrets scoped to their owner, with audit events and PostgreSQL integration tests. A learning project, not production ready.
-
 ## Focus
 
-I build reliable software and study computer science, working toward AI engineering. My ground is systems and databases in C, search and ranking algorithms, and Python backend engineering, and I learn in the open by contributing to real codebases.
+I build reliable software and study computer science, working toward AI engineering. My long term direction is growing Virtual Farm into a real product, grounded in systems and databases in C, search and ranking algorithms, and Python backend engineering. I also contribute to external codebases.
 
 ## Open source
 
-**169 pull requests merged** in total, **8 in external projects**, plus one accepted answer in [FastAPI Discussions](https://github.com/fastapi/fastapi/discussions/16889). I learn the surrounding implementation, solve concrete issues, add tests, and respond to maintainer feedback.
+**177 pull requests merged** in total, **10 in external projects**, and the **Galaxy Brain** badge earned with accepted answers in [FastAPI Discussions](https://github.com/fastapi/fastapi/discussions/16889) and [Next.js Discussions](https://github.com/vercel/next.js/discussions/103426). In Winter of Code Social, three of my pull requests have merged so far: CloudBurst, OpenFlow, and Smart-Link-Intelligence. My contribution work follows the same pattern each time: read the surrounding code, fix the scoped issue, add tests, and respond to maintainer feedback.
 
 | Contribution | Work |
 | --- | --- |
 | [Future AGI #3923](https://github.com/future-agi/future-agi/pull/3923) | Guarded the six sites the maintainer specified, evidence mapped site by site |
-| [CoderCops ogcops #460](https://github.com/codercops/ogcops/pull/460) | og:image:url fallback when og:image has no content, with tests |
+| [Smart-Link-Intelligence #77](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/77) | Prevented CSV formula injection in analytics and admin exports, with tests |
+| [OpenFlow #196](https://github.com/ali0786mehdi/OpenFlow/pull/196) | Minimum coins dynamic programming drill, Winter of Code Social |
 | [CloudBurst #37](https://github.com/Nandaninaulaa/Cloudburst-intelligence-System/pull/37) | Core prediction and alert tests, Winter of Code Social |
+| [CoderCops ogcops #460](https://github.com/codercops/ogcops/pull/460) | og:image:url fallback when og:image has no content, with tests |
 | [Soup #1243](https://github.com/MakazhanAlpamys/Soup/pull/1243) | Transformers 5 BatchEncoding fix with regression coverage |
-| [pycubrid #378](https://github.com/cubrid-lab/pycubrid/pull/378) | Strict positive integer validation for Cursor.arraysize, sync and async |
 
 <p align="center">
   <sub>The contribution city above is drawn from my real GitHub activity and refreshed daily by a generator I built: every building is a day, taller buildings mean more contributions, and quiet days stay parks.</sub>
