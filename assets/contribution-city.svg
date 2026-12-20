@@ -7,7 +7,7 @@
 <text x="44" y="54" font-size="13" font-weight="700" letter-spacing="3.5" fill="#3fb950">CONTRIBUTION CITY</text>
 <text x="44" y="106" font-size="47" font-weight="800" fill="#f0f6fc">1,730</text>
 <text x="44" y="132" font-size="14.5" fill="#8fae97">contributions in the last year</text>
-<text x="44" y="164" font-size="14" fill="#c9d1d9"><tspan font-weight="700" fill="#3fb950">102</tspan> active days</text>
+<text x="44" y="164" font-size="14" fill="#c9d1d9"><tspan font-weight="700" fill="#3fb950">103</tspan> active days</text>
 <text x="44" y="188" font-size="14" fill="#8fae97">Busiest day: <tspan font-weight="700" fill="#3fb950">87</tspan> · Nov 23</text>
 <path transform="translate(50 208) scale(0.85)" fill="#e3b341" d="M0-7 L2.1-2.4 7-2.1 3.4 1.3 4.2 6.2 0 3.6 -4.2 6.2 -3.4 1.3 -7-2.1 -2.1-2.4 Z"/>
 <text x="63" y="213" font-size="14" fill="#c9d1d9">76 stars across my projects · 4 forks</text>
@@ -375,5 +375,5 @@
 <text x="433.5" y="520" font-size="12.5" fill="#9fb3a8">TypeScript 6%</text>
 <circle cx="548.4" cy="516" r="4" fill="#DA5B0B"/>
 <text x="558.4" y="520" font-size="12.5" fill="#9fb3a8">Jupyter Notebook 6%</text>
-<text x="1156" y="520" font-size="11.5" fill="#5b7263" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Jul 5 to Dec 19, 2026 · refreshes daily</text>
+<text x="1156" y="520" font-size="11.5" fill="#5b7263" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Jul 5 to Dec 20, 2026 · refreshes daily</text>
 </svg>
