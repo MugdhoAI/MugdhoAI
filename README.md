@@ -33,12 +33,12 @@
 <h3 align="center">Tech Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,sqlite,html,css" height="40" alt="C, C++, Python, JavaScript, SQLite, HTML, and CSS" /><br>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,fastapi,flask,githubactions,azure,gcp,vercel,netlify" height="40" alt="Git, GitHub, Linux, FastAPI, Flask, GitHub Actions, Azure, Google Cloud, Vercel, and Netlify" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,ts,js,react,nextjs,tailwind,html,css" height="40" alt="C, C++, Python, TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, and CSS" /><br>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,sqlite,postgres,docker,git,githubactions,linux,netlify" height="40" alt="FastAPI, Flask, Django, SQLite, PostgreSQL, Docker, Git, GitHub Actions, Linux, and Netlify" />
 </p>
 
 <p align="center">
-  <sub>C · C++ · Python · Databases · Search · AI and ML · Open source</sub>
+  <sub>Systems in C · Python backends · TypeScript frontends · Databases · Search · AI and ML · Open source</sub>
 </p>
 
 ## Top projects
@@ -61,15 +61,15 @@ I build reliable software and study computer science, working toward AI engineer
 
 ## Open source
 
-**177 pull requests merged** in total, **10 in external projects**, and the **Galaxy Brain** badge earned with accepted answers in [FastAPI Discussions](https://github.com/fastapi/fastapi/discussions/16889) and [Next.js Discussions](https://github.com/vercel/next.js/discussions/103426). In Winter of Code Social, three of my pull requests have merged so far: CloudBurst, OpenFlow, and Smart-Link-Intelligence. My contribution work follows the same pattern each time: read the surrounding code, fix the scoped issue, add tests, and respond to maintainer feedback.
+**Eight pull requests merged in Winter of Code Social** so far, with merged work in external projects including Future AGI, CoderCops, and Soup, and the **Galaxy Brain** badge earned with accepted answers in [FastAPI Discussions](https://github.com/fastapi/fastapi/discussions/16889) and [Next.js Discussions](https://github.com/vercel/next.js/discussions/103426). My contribution work follows the same pattern each time: read the surrounding code, fix the scoped issue, add tests, and respond to maintainer feedback.
 
 | Contribution | Work |
 | --- | --- |
 | [Future AGI #3923](https://github.com/future-agi/future-agi/pull/3923) | Guarded the six sites the maintainer specified, evidence mapped site by site |
-| [Smart-Link-Intelligence #77](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/77) | Prevented CSV formula injection in analytics and admin exports, with tests |
+| [Smart-Link-Intelligence #152](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/152) | Enforced saved user preferences and visit retention across the app, 289 tests passing |
+| [MDC-Audit #25](https://github.com/likhitha827/MDC-Audit/pull/25) | Batch audit command for markdown files, with tests |
+| [MRZ check digits #26](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system/pull/26) | ICAO 9303 MRZ parsing and check digit validation on synthetic samples |
 | [OpenFlow #196](https://github.com/ali0786mehdi/OpenFlow/pull/196) | Minimum coins dynamic programming drill, Winter of Code Social |
-| [CloudBurst #37](https://github.com/Nandaninaulaa/Cloudburst-intelligence-System/pull/37) | Core prediction and alert tests, Winter of Code Social |
-| [CoderCops ogcops #460](https://github.com/codercops/ogcops/pull/460) | og:image:url fallback when og:image has no content, with tests |
 | [Soup #1243](https://github.com/MakazhanAlpamys/Soup/pull/1243) | Transformers 5 BatchEncoding fix with regression coverage |
 
 <p align="center">
