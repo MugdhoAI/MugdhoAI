@@ -33,8 +33,8 @@
 <h3 align="center">Tech Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,ts,js,react,nextjs,tailwind,html,css" height="40" alt="C, C++, Python, TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, and CSS" /><br>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,sqlite,postgres,docker,git,githubactions,linux,netlify" height="40" alt="FastAPI, Flask, Django, SQLite, PostgreSQL, Docker, Git, GitHub Actions, Linux, and Netlify" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,ts,js,react,nextjs,tailwind,html,css,nodejs" height="40" alt="C, C++, Python, TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS, and Node.js" /><br>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,sqlite,postgres,docker,git,github,githubactions,linux,vscode,netlify" height="40" alt="FastAPI, Flask, Django, SQLite, PostgreSQL, Docker, Git, GitHub, GitHub Actions, Linux, VS Code, and Netlify" />
 </p>
 
 <p align="center">
