@@ -61,7 +61,7 @@ Working toward AI engineering, growing Virtual Farm into a real product. Grounde
 
 ## Open source
 
-**27 pull requests merged in Winter of Code Social**, **rank 4 in CoderCops December 2026** with 2 merged, plus merged work in Future AGI and Soup. **Galaxy Brain** badge earned with accepted answers in [FastAPI Discussions](https://github.com/fastapi/fastapi/discussions/16889) and [Next.js Discussions](https://github.com/vercel/next.js/discussions/103426). Pattern each time: read surrounding code, fix scoped issue, add tests, respond to maintainer feedback.
+**27 pull requests merged in Winter of Code Social**, **4 pull requests merged in CoderCops December 2026**, plus merged work in Future AGI and Soup. **Galaxy Brain** and **Starstruck** badges earned, Galaxy Brain with accepted answers in [FastAPI Discussions](https://github.com/fastapi/fastapi/discussions/16889) and [Next.js Discussions](https://github.com/vercel/next.js/discussions/103426), and Starstruck with [ai-agents-guide](https://github.com/MugdhoAI/ai-agents-guide) at 16 stars. Pattern each time: read surrounding code, fix scoped issue, add tests, respond to maintainer feedback.
 
 | Contribution | Work |
 | --- | --- |
